@@ -50,7 +50,6 @@ class MlbPlayer( object ):
         pass
 
 
-    ## TODO - Improve to get default values of properties
     def __unicode__(self):
         return str( vars( self ) )
 
@@ -58,7 +57,6 @@ class MlbPlayer( object ):
         return self.__unicode__()
 
 def main():
-    #Source of the datafile: https://people.sc.fsu.edu/~jburkardt/data/csv/mlb_players.csv
     mlb_players=MlbPlayer.create_from_csv( 
         file_name='mlb_players.csv', headers=True, delimiter=',', quotechar='"' )
         
