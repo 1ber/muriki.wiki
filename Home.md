@@ -1,6 +1,7 @@
 # Simple test to convert a csv file to a sqlite database
 
-`#!/usr/bin/env python
+`
+#!/usr/bin/env python
 import sys
 from muriki.DataProperty import *
 from muriki.DataEntity import *
