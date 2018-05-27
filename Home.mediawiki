@@ -63,5 +63,18 @@ The auto_data_property decorator is mean to specify data fields read from the fi
     :param input_format: Data used to convert data (specially for dates)
     :param csv_position:    Position of the field in an csv line 
                             (zero based)
+*data_entity decorator parameters
+    This class decorator is to be used to allow an class to be easily
+    used to import data from files and persist this data
 
-
+    :param cls: The class to be decorated, passed automatically to the
+        decorator
+    :param database_engine: Database engine to be used to
+        persist data, see the DataProperty.Sql.DatabaseEngine
+    :param database_server_address: network address of the
+        server that will be used to persist data
+    :param database_user: user to persist data, if necessary
+    :param database_password: password to grant access to
+        the user on the database
+    :param database_port: TCP port of the database server to
+        be used in the connection
