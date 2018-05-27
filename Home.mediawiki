@@ -1,7 +1,7 @@
-* How Muriki works
+#How Muriki works#
 Muriki try to simplify the task of read data from files and persist it in databases. For now it can read data from csv and fixed length files and persist it. For now it can import data from a file to a single table on an specified database.
 
-** How to uset it
+#How to uset it#
 You can install it with pip (pip install muriki). Check the tutorial directory to an use example.
  @data_entity( database_engine = Sql.Sqlite, database_name='mlb_players.db' )
  class MlbPlayer( object ):
