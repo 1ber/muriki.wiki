@@ -7,3 +7,9 @@ You can install it with pip (pip install muriki). Check the tutorial directory t
 The data_entity decorator is mean to be used in the class that will be instantiated  in each row read from the file(s). This will be also the name of the table created (if not exists) in the specified database. In this case the data will be persisted in a Sqlite database with the file name: mlb_players.db
 
 The auto_data_property decorator is mean to specify data fields read from the file and persisted as columns in the database.
+
+ class ColumnType(Enum):
+         AUTO_INCREMENT = 0      #An self increment index column
+         PRIMARY_KEY = 1         #Non repeting data, used to index table
+         INDEX = 2               #Secondary index, can repeat
+         SIMPLE = 3              #Common data
