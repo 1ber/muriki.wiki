@@ -63,5 +63,5 @@ The auto_data_property decorator is mean to specify data fields read from the fi
     :param input_format: Data used to convert data (specially for dates)
     :param csv_position:    Position of the field in an csv line 
                             (zero based)
-    """
+
 
