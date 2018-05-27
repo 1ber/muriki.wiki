@@ -25,10 +25,7 @@ The auto_data_property decorator is mean to specify data fields read from the fi
 
 
 
-    """
-    This is the decorator that insert the functions and parameters
-    to the given data column.
-
+*data_property and auto_data_property decorator parameters:
     :param fget: The getter function
     :param length: The only valid length of the column/field data
     :param min_length:  The minimum valid length  of the 
