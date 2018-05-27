@@ -4,15 +4,15 @@ Muriki try to simplify the task of read data from files and persist it in databa
 # How to uset it
 You can install it with pip (pip install muriki). Check the tutorial folder to an use sample.
 
-`@data_entity( database_engine = Sql.Sqlite, database_name='mlb_players.db' )
-`class Mlb( object ):
-`    @auto_data_property(
-`        data_type=int,
-`        sql_column_type=Sql.ColumnType.AUTO_INCREMENT,
-`         white_space_behaviour=WhiteSpaceBehaviour.COLLAPSE
-`    )
-`    def _id():
-`        pass
+`@data_entity( database_engine = Sql.Sqlite, database_name='mlb_players.db' )`
+`class Mlb( object ):`
+    `@auto_data_property(`
+        `data_type=int,`
+        `sql_column_type=Sql.ColumnType.AUTO_INCREMENT,`
+         `white_space_behaviour=WhiteSpaceBehaviour.COLLAPSE`
+    `)`
+    `def _id():`
+        `pass`
 
 The data_entity decorator is mean to be used in the class that will be instantiated  in each row read from the file(s). This will be also the name of the table created (if not exists) in the specified database. In this case the data will be persisted in a Sqlite database with the file name: mlb_players.db
 
