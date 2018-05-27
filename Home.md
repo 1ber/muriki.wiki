@@ -4,7 +4,7 @@ Muriki try to simplify the task of read data from files and persist it in databa
 # How to uset it
 You can install it with pip (pip install muriki). Check the tutorial folder to an use sample.
 
-``@data_entity( database_engine = Sql.Sqlite, database_name='mlb_players.db' )``
+ @data_entity( database_engine = Sql.Sqlite, database_name='mlb_players.db' )
 ``class Mlb( object ):``
     ``@auto_data_property(``
         ``data_type=int,``
